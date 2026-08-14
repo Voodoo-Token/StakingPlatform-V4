@@ -607,5 +607,23 @@ body.voodoo-ui-open {
   font-weight: 700;
   text-decoration: none;
 }
+.seo-blurb h3 {
+  margin: 18px 0 8px !important;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  color: #111 !important;
+}
+.seo-blurb p + p { margin-top: 10px !important; }
+.seo-blurb ol {
+  margin: 8px 0 12px !important;
+  padding-left: 20px;
+  color: #374151 !important;
+}
+.seo-blurb li {
+  margin: 6px 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #374151 !important;
+}
 
 

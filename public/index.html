@@ -34,7 +34,7 @@
     "@type": "WebPage",
     "name": "Stake Voodoo Token, Earn MAGIC & POISON Rewards",
     "url": "https://staking.voodootoken.com/",
-    "description": "Stake VDO on PulseChain, choose your staking pool and earn MAGIC or POISON Reward Tokens.",
+    "description": "Stake Voodoo Token (VDO) on PulseChain in six pools and earn MAGIC or POISON rewards. Voodoo DAO governance lets VDO holders vote on staking parameters.",
     "primaryImageOfPage": {
       "@type": "ImageObject",
       "url": "https://staking.voodootoken.com/staking-meta-square.png",
@@ -51,7 +51,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   <script src="https://unpkg.com/ethers@5.7.2/dist/ethers.umd.min.js"></script>
-  <link rel="stylesheet" href="/css/staking.css?v=76" />
+  <link rel="stylesheet" href="/css/staking.css?v=77" />
   <!-- Exact Custom scrollbar Plugin CSS (selectors: .windows-scrollbar) -->
   <link rel="stylesheet" href="/css/windows-scrollbar.css?v=2" />
   <link rel="stylesheet" href="/js/rainbow-bridge.css?v=69" />
@@ -103,9 +103,22 @@
     <div id="poolsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-8"></div>
   </main>
 
-  <section class="seo-blurb" aria-label="About Voodoo Staking" style="display:block;max-width:980px;width:calc(100% - 32px);margin:56px auto 24px;padding:20px 22px;background:#fff;color:#111;border-radius:16px;box-sizing:border-box;position:relative;z-index:2;flex-shrink:0;">
-    <h2 style="margin:0 0 8px;font-size:20px;font-weight:700;line-height:1.3;color:#111;">Stake Voodoo Token on PulseChain</h2>
-    <p style="margin:0;font-size:15px;line-height:1.55;color:#374151;">Stake VDO on PulseChain, choose your staking pool and earn <a href="https://voodootoken.com/magic-reward-token" target="_blank" rel="noopener noreferrer" style="color:#111;font-weight:700;text-decoration:none;">MAGIC</a> or <a href="https://voodootoken.com/poison-reward-token/" target="_blank" rel="noopener noreferrer" style="color:#111;font-weight:700;text-decoration:none;">POISON</a> Reward Tokens.</p>
+  <section class="seo-blurb" aria-label="About Voodoo Staking" style="display:block;max-width:980px;width:calc(100% - 32px);margin:56px auto 24px;padding:22px 24px;background:#fff;color:#111;border-radius:16px;box-sizing:border-box;position:relative;z-index:2;flex-shrink:0;">
+    <h2>Stake Voodoo Token on PulseChain</h2>
+    <p>The Voodoo Staking Platform is a PulseChain staking dApp. You lock <strong>Voodoo Token (VDO)</strong> in a smart contract and earn <a href="https://voodootoken.com/magic-reward-token" target="_blank" rel="noopener noreferrer">MAGIC</a> or <a href="https://voodootoken.com/poison-reward-token/" target="_blank" rel="noopener noreferrer">POISON</a> Reward Tokens. Live APY comes from the on-chain pools, up to 30% depending on lock time.</p>
+
+    <h3>How Voodoo staking works</h3>
+    <ol>
+      <li>Connect a wallet on <strong>PulseChain (369)</strong> with Voodoo Wallet or Other.</li>
+      <li>Pick one of <strong>six staking pools</strong>: MAGIC or POISON rewards, locked for 30, 60, or 120 days.</li>
+      <li>Approve VDO, enter the amount, then tap Stake. Your tokens stay in the staking contract until the lock ends.</li>
+      <li>When the timer is done, unstake to receive your VDO plus the earned MAGIC or POISON rewards.</li>
+    </ol>
+    <p>Longer locks pay a higher APY. Use the calculator above the pools to estimate rewards before you stake. All rates are read from StakingPlatform V4 on PulseChain.</p>
+
+    <h3>DAO integration</h3>
+    <p>Staking is tied to <a href="https://dao.voodootoken.com/" target="_blank" rel="noopener noreferrer">Voodoo DAO governance</a>. VDO holders can lock tokens in the DAO to create and vote on proposals. A proposal needs at least 10,000 VDO, a 10% quorum, and 51% yes votes. Voting lasts 3 days, then a 2-day timelock before execution.</p>
+    <p>That governance can change staking parameters, including reducing pool APY (up to 50%) so rewards stay sustainable. Same VDO you stake here is the token used to vote. Stake for yield, use the DAO to help set the rules.</p>
   </section>
 
   <footer class="bg-black text-white py-3 mt-auto w-full">
