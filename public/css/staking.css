@@ -574,32 +574,36 @@ body.voodoo-ui-open {
 }
 
 .seo-blurb {
+  display: block !important;
   max-width: 980px;
   width: calc(100% - 32px);
   margin: 56px auto 24px;
   padding: 20px 22px;
-  background: #fff;
-  color: #111;
+  background: #fff !important;
+  color: #111 !important;
   border-radius: 16px;
   box-sizing: border-box;
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
   user-select: text;
   -webkit-user-select: text;
 }
 .seo-blurb h2 {
-  margin: 0 0 8px;
-  font-size: 20px;
-  font-weight: 700;
+  margin: 0 0 8px !important;
+  font-size: 20px !important;
+  font-weight: 700 !important;
   line-height: 1.3;
-  color: #111;
+  color: #111 !important;
 }
 .seo-blurb p {
-  margin: 0;
-  font-size: 15px;
+  margin: 0 !important;
+  font-size: 15px !important;
   line-height: 1.55;
-  color: #374151;
+  color: #374151 !important;
 }
 .seo-blurb a {
-  color: #111;
+  color: #111 !important;
   font-weight: 700;
   text-decoration: none;
 }
