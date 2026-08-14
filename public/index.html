@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Voodoo Staking Portal</title>
+  <title>Stake Voodoo Token, Earn MAGIC &amp; POISON Rewards</title>
+  <meta name="description" content="Stake VDO on PulseChain, choose your staking pool and earn MAGIC or POISON Reward Tokens." />
+  <link rel="canonical" href="https://staking.voodootoken.com/" />
+  <link rel="sitemap" type="application/xml" href="https://staking.voodootoken.com/sitemap.xml" />
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="icon" type="image/png" sizes="512x512" href="/Voodoo-Token-Logo.png">
@@ -11,12 +14,25 @@
   <link rel="apple-touch-icon" href="/Voodoo-Token-Logo.png">
   <link rel="manifest" href="/manifest.json">
   <meta name="theme-color" content="#0a2f3c">
-  <meta property="og:image" content="/Voodoo-Token-Logo.png">
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Voodoo Staking Portal" />
+  <meta property="og:url" content="https://staking.voodootoken.com/" />
+  <meta property="og:title" content="Stake Voodoo Token, Earn MAGIC &amp; POISON Rewards" />
+  <meta property="og:description" content="Stake VDO on PulseChain, choose your staking pool and earn MAGIC or POISON Reward Tokens." />
+  <meta property="og:image" content="https://staking.voodootoken.com/staking-meta.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Stake Voodoo Token, Earn MAGIC &amp; POISON Rewards" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Stake Voodoo Token, Earn MAGIC &amp; POISON Rewards" />
+  <meta name="twitter:description" content="Stake VDO on PulseChain, choose your staking pool and earn MAGIC or POISON Reward Tokens." />
+  <meta name="twitter:image" content="https://staking.voodootoken.com/staking-meta.png" />
+  <link rel="image_src" href="https://staking.voodootoken.com/staking-meta.png" />
   <meta name="msapplication-TileImage" content="/Voodoo-Token-Logo.png">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   <script src="https://unpkg.com/ethers@5.7.2/dist/ethers.umd.min.js"></script>
-  <link rel="stylesheet" href="/css/staking.css?v=74" />
+  <link rel="stylesheet" href="/css/staking.css?v=75" />
   <!-- Exact Custom scrollbar Plugin CSS (selectors: .windows-scrollbar) -->
   <link rel="stylesheet" href="/css/windows-scrollbar.css?v=2" />
   <link rel="stylesheet" href="/js/rainbow-bridge.css?v=69" />
@@ -60,13 +76,18 @@
     <img data-sp4="flowIcons" src="/icons.png" alt="Staking flow" class="w-64 h-auto" style="background:transparent" />
   </div>
 
-  <h1 id="activeSince" class="text-4xl mb-8 text-white text-center font-bold drop-shadow-lg">
+  <p id="activeSince" class="text-4xl mb-8 text-white text-center font-bold drop-shadow-lg">
     Active Since: calculating...
-  </h1>
+  </p>
 
   <main class="flex-grow p-4 md:p-8 max-w-7xl mx-auto w-full">
     <div id="poolsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-8"></div>
   </main>
+
+  <section class="seo-blurb" aria-label="About Voodoo Staking">
+    <h2>Stake Voodoo Token on PulseChain</h2>
+    <p>Stake VDO on PulseChain, choose your staking pool and earn <a href="https://voodootoken.com/magic-reward-token" target="_blank" rel="noopener noreferrer">MAGIC</a> or <a href="https://voodootoken.com/poison-reward-token/" target="_blank" rel="noopener noreferrer">POISON</a> Reward Tokens.</p>
+  </section>
 
   <footer class="bg-black text-white py-3 mt-auto w-full">
     <div class="px-5 flex flex-col md:flex-row justify-between items-center">
